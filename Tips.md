@@ -39,3 +39,5 @@ module Exposable
   end
 end
 ```
+
+It's not necessary to override `expose!` method because `active_decorator` already decorates instance variables passed to views.
